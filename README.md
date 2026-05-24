@@ -7,7 +7,7 @@ Majoring in Automation and Control Engineering.
 
 🔍 I am currently seeking job opportunities and have a strong passion for working with data, artificial intelligence, and robotic control.
 
-🌱 Scientific Research Paper representing HCMUT titled:
+🌱 The scientific research paper, a collaboration with Phung Khai Minh representing HCMUT:
 
 English:
 
