@@ -3,7 +3,9 @@
 
 
 I am a final-year student at Ho Chi Minh City University of Technology (HCMUT) 
+
 Majoring in Automation and Control Engineering. 
+
 🔍 I am currently seeking job opportunities and have a strong passion for working with data, artificial intelligence, and robotic control.
 
 🌱 I have authored a scientific research paper representing HCMUT titled:
