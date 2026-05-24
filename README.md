@@ -1,7 +1,6 @@
 ### ✨ Greeting
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&width=435&lines=Welcome+to+my+GitHub!;AI+%26+Robotics+Enthusiast;Always+learning+new+things)](https://git.io/typing-svg)
 
-
 I am a final-year student at Ho Chi Minh City University of Technology (HCMUT) 
 
 Majoring in Automation and Control Engineering. 
@@ -10,8 +9,13 @@ Majoring in Automation and Control Engineering.
 
 🌱 I have authored a scientific research paper representing HCMUT titled:
 
+English:
+
 “Development of an algorithm for obstacle detection using camera and 2D LiDAR for autonomous delivery robots in a university environment.”
 
+Vietnamese:
+
+"Phát triển thuật toán nhận diện vật cản bằng camera và lidar 2d cho xe giao hàng tự hành trong môi trường đại học"
 
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
