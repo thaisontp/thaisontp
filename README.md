@@ -1,17 +1,14 @@
-# Hi there 👋 I'm Thái Sơn
+### ✨ Greeting
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&width=435&lines=Welcome+to+my+GitHub!;AI+%26+Robotics+Enthusiast;Always+learning+new+things)](https://git.io/typing-svg)
 
-🎓 Final-year student at Ho Chi Minh City University of Technology (HCMUT)  
-🔧 Major: Automation and Control Engineering  
-🤖 Passionate about Data, Artificial Intelligence, and Robotics  
 
----
+I am a final-year student at Ho Chi Minh City University of Technology (HCMUT) 
+Majoring in Automation and Control Engineering. 
+🔍 I am currently seeking job opportunities and have a strong passion for working with data, artificial intelligence, and robotic control.
 
-### 🚀 About Me
-- 🔍 Interested in applying AI to control systems and autonomous robots  
-- 📊 Exploring data-driven solutions for optimization and automation  
-- 🌱 Currently seeking opportunities to grow as an AI/Robotics engineer  
+🌱 I have authored a scientific research paper representing HCMUT titled:
+“Development of an algorithm for obstacle detection using camera and 2D LiDAR for autonomous delivery robots in a university environment.”
 
----
 
 ### 🛠️ Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -19,20 +16,7 @@
 ![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white)
 
----
 
-### 📈 GitHub Stats
-![Thaisontp's GitHub stats](https://github-readme-stats.vercel.app/api?username=thaisontp&show_icons=true&theme=radical)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=thaisontp&layout=compact&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 
----
-
-### ✨ Fun Animation
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F70000&width=435&lines=Welcome+to+my+GitHub!;AI+%26+Robotics+Enthusiast;Always+learning+new+things)](https://git.io/typing-svg)
-
----
-
-### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tpts7305/)
 
