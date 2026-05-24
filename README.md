@@ -9,10 +9,11 @@ Majoring in Automation and Control Engineering.
 🔍 I am currently seeking job opportunities and have a strong passion for working with data, artificial intelligence, and robotic control.
 
 🌱 I have authored a scientific research paper representing HCMUT titled:
+
 “Development of an algorithm for obstacle detection using camera and 2D LiDAR for autonomous delivery robots in a university environment.”
 
 
-### 🛠️ Tech Stack
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![ROS](https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white)
