@@ -1,4 +1,6 @@
 ## Hi there 👋
+<span style="color:blue">This text is blue</span>
+<span style="color:#FF5733">This text is orange-red</span>
 
 <!--
 **thaisontp/thaisontp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
